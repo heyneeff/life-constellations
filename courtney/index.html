@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Total Life Constellation for Courtney VanCulin: astrology, Human Design and I Ching.">
+<title>Courtney VanCulin Natal Report</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+Symbols&display=swap">
+<style>
+html { color-scheme: light dark; }
+body { margin: 0; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+/* Layout: a single reading column under a pre-dawn header; the wheel sits beside the signature on wide screens and stacks on phones. */
+:root {
+  --bg: #eef1f6;
+  --surface: #f8f9fc;
+  --ink: #1c2233;
+  --muted: #5a6378;
+  --rule: #cfd5e2;
+  --accent: #b5602f;   /* the dawn: Sun about to rise behind a crescent */
+  --cool: #3c5a8c;     /* night sky, Capricorn stack */
+  --soft: #8a6aa8;     /* Neptune / Pisces */
+  --hard: #b5463a;
+  --easy: #3c7d6a;
+  --f-display: "Italiana", "Didot", "Bodoni 72", Georgia, serif;
+  --f-body: "Source Serif 4", "Iowan Old Style", Georgia, serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --f-glyph: "Noto Sans Symbols", "Apple Symbols", "Segoe UI Symbol", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121624; --surface: #1a2031; --ink: #e4e8f2; --muted: #9aa3b8; --rule: #2e3650;
+    --accent: #e39a64; --cool: #8eaee0; --soft: #b89ad6; --hard: #e07d6f; --easy: #78c2a8;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121624; --surface: #1a2031; --ink: #e4e8f2; --muted: #9aa3b8; --rule: #2e3650;
+  --accent: #e39a64; --cool: #8eaee0; --soft: #b89ad6; --hard: #e07d6f; --easy: #78c2a8;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink);
+  font-family: var(--f-body); font-size: 17px; line-height: 1.6;
+}
+.wrap {
+  max-width: 1040px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 40px 72px;
+  display: grid; gap: 56px;
+}
+header { display: grid; gap: 14px; }
+.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+h1 { font-family: var(--f-display); font-weight: 400; font-size: clamp(42px, 8vw, 80px); line-height: 1; margin: 0; text-wrap: balance; }
+.birth { font-family: var(--f-mono); font-size: 14px; color: var(--muted); }
+.big3 { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 8px; }
+.big3 div { display: grid; }
+.big3 b { font-family: var(--f-display); font-weight: 400; font-size: 28px; }
+.big3 span { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+h2 { font-family: var(--f-display); font-weight: 400; font-size: clamp(30px, 5vw, 44px); line-height: 1.1; margin: 0 0 6px; text-wrap: balance; }
+h3 { font-size: 19px; font-weight: 600; margin: 0; text-wrap: balance; }
+h3 .pos { font-family: var(--f-mono); font-weight: 400; font-size: 13px; color: var(--muted); margin-left: 8px; white-space: nowrap; }
+p { margin: 0; max-width: 66ch; }
+.lede { font-size: 19px; }
+section { display: grid; gap: 22px; }
+.sig { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+.sig > * { min-width: 0; }
+@media (max-width: 820px) { .sig { grid-template-columns: 1fr; } }
+.wheel { width: 100%; max-width: 520px; aspect-ratio: 1; justify-self: center; }
+.wheel svg { width: 100%; height: 100%; display: block; }
+.notes { display: grid; gap: 26px; }
+.note { display: grid; gap: 6px; }
+.g { font-family: var(--f-glyph); }
+
+/* positions table */
+.tblwrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; font-size: 15px; }
+th, td { text-align: left; padding: 7px 14px 7px 0; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+th { font-family: var(--f-mono); font-weight: 500; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+td.m { font-family: var(--f-mono); font-size: 14px; }
+.twocol { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; }
+.twocol > * { min-width: 0; }
+@media (max-width: 820px) { .twocol { grid-template-columns: 1fr; } }
+.asp-hard { color: var(--hard); }
+.asp-easy { color: var(--easy); }
+.asp-minor { color: var(--soft); }
+
+/* the passage */
+.now { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 28px max(18px, 3vw); display: grid; gap: 26px; }
+.transits { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 26px 36px; }
+.tr { display: grid; gap: 6px; align-content: start; }
+.passes { display: flex; flex-wrap: wrap; gap: 6px; }
+.pass { font-family: var(--f-mono); font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--rule); color: var(--muted); }
+.pass.done { text-decoration: line-through; text-decoration-color: var(--muted); opacity: .75; }
+.pass.next { border-color: var(--accent); color: var(--accent); }
+
+/* timeline */
+ol.tl { list-style: none; margin: 0; padding: 0; display: grid; }
+ol.tl li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+ol.tl time { font-family: var(--f-mono); font-size: 13px; color: var(--muted); padding-top: 2px; font-variant-numeric: tabular-nums; }
+ol.tl li.past time, ol.tl li.past span { opacity: .55; }
+ol.tl li.today time { color: var(--accent); }
+ol.tl span b { font-weight: 600; }
+.yr { font-family: var(--f-mono); font-size: 12px; letter-spacing: .14em; color: var(--muted); padding: 20px 0 6px; border-bottom: 1px solid var(--rule); }
+/* elections */
+.elgroup { display: grid; gap: 4px; }
+.el { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 6px 24px; padding: 16px 0; border-top: 1px solid var(--rule); }
+.el:last-child { border-bottom: 1px solid var(--rule); }
+.el .when { display: grid; gap: 2px; align-content: start; }
+.el .when b { font-family: var(--f-display); font-weight: 400; font-size: 24px; line-height: 1.1; }
+.el .when span { font-family: var(--f-mono); font-size: 13px; color: var(--accent); }
+.el .body { display: grid; gap: 6px; min-width: 0; }
+.el .use { font-family: var(--f-mono); font-size: 12px; color: var(--muted); letter-spacing: .04em; }
+.el .caveat { font-size: 15px; color: var(--muted); font-style: italic; }
+@media (max-width: 560px) { .el { grid-template-columns: 1fr; } }
+.tag { display: inline-block; font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; border: 1px solid currentColor; }
+.tag.id { color: var(--accent); }
+.tag.luck { color: var(--easy); }
+
+/* human design */
+.hd { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 40px; align-items: start; }
+.hd > * { min-width: 0; }
+@media (max-width: 820px) { .hd { grid-template-columns: 1fr; } }
+.bodygraph { width: 100%; max-width: 300px; justify-self: center; }
+.bodygraph svg { width: 100%; height: auto; display: block; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px 24px; }
+.fact { display: grid; gap: 2px; }
+.fact span { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.fact b { font-weight: 600; }
+.gates td:first-child, .gates th:first-child { text-align: right; }
+.gates td:nth-child(2), .gates th:nth-child(2) { text-align: center; padding-right: 14px; }
+.gates .des { color: var(--hard); }
+.gates .per { color: var(--ink); }
+.agree { display: grid; gap: 18px; counter-reset: none; }
+.agree .note p { font-size: 16px; }
+/* i ching */
+.cast { display: flex; flex-wrap: wrap; align-items: center; gap: 20px 32px; }
+.hex { display: grid; gap: 7px; width: 96px; }
+.hex .ln { height: 11px; display: flex; gap: 14px; }
+.hex .ln i { flex: 1; background: var(--ink); border-radius: 1px; }
+.hex .ln.mv i { background: var(--accent); }
+.hexcap { display: grid; gap: 2px; }
+.hexcap b { font-family: var(--f-display); font-weight: 400; font-size: 30px; line-height: 1.05; }
+.hexcap span { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.arrow { font-family: var(--f-display); font-size: 36px; color: var(--accent); }
+.cf { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 26px 36px; }
+ul.pts { margin: 0; padding-left: 1.1em; display: grid; gap: 6px; max-width: 66ch; }
+.practice { display: grid; gap: 22px; }
+.pr { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px 16px; }
+.pr .n { font-family: var(--f-display); font-size: 34px; line-height: 1; color: var(--accent); }
+.pr > div { display: grid; gap: 6px; min-width: 0; }
+.seeds { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px 28px; }
+.seed { display: grid; gap: 4px; padding-top: 12px; border-top: 2px solid var(--accent); }
+.seed span { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+/* navigation */
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--surface); }
+.topbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--surface); border-bottom: 1px solid var(--rule); }
+.topbar-in { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 10px 0; display: grid; gap: 6px; }
+.brand { font-family: var(--f-display); font-size: 22px; color: var(--ink); text-decoration: none; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.brand span { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; margin: 0 -8px; }
+.nav::-webkit-scrollbar { display: none; }
+.nav a { flex: none; font-family: var(--f-mono); font-size: 13px; color: var(--muted); text-decoration: none; padding: 8px 8px 10px; border-bottom: 2px solid transparent; }
+.nav a:hover { color: var(--ink); }
+.nav a.on { color: var(--accent); border-bottom-color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 3px; }
+.wrap.page { padding-block: 36px 40px; }
+.wrap.foot { padding-block: 0 56px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+.card { display: grid; gap: 6px; align-content: start; padding: 18px; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; color: var(--ink); text-decoration: none; transition: border-color .15s; }
+.card:hover { border-color: var(--accent); }
+.card b { font-family: var(--f-display); font-weight: 400; font-size: 24px; line-height: 1.15; }
+.card .teaser { font-size: 15px; color: var(--muted); }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-top: 8px; border-top: 1px solid var(--rule); }
+.pager a { display: grid; gap: 2px; padding: 14px 0; color: var(--ink); text-decoration: none; font-family: var(--f-display); font-size: 24px; }
+.pager a span { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.pager a.next { text-align: right; }
+.pager a:hover { color: var(--accent); }
+@media (prefers-reduced-motion: no-preference) { .page:not([hidden]) { animation: fadein .25s ease-out; } @keyframes fadein { from { opacity: .4; } to { opacity: 1; } } }
+footer { font-family: var(--f-mono); font-size: 12px; color: var(--muted); display: grid; gap: 6px; }
+footer p { max-width: 90ch; }
+</style>
+</head>
+<body>
+
+
+
+<div class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#overview">Courtney VanCulin <span>Total Life Constellation</span></a>
+    <nav class="nav" aria-label="Report sections">
+      <a href="#overview" data-nav="overview">Overview</a>
+      <a href="#chart" data-nav="chart">Natal Chart</a>
+      <a href="#now" data-nav="now">Right Now</a>
+      <a href="#elections" data-nav="elections">Elections</a>
+      <a href="#design" data-nav="design">Human Design</a>
+      <a href="#chief-feature" data-nav="chief-feature">Chief Feature</a>
+      <a href="#destiny" data-nav="destiny">Destiny</a>
+      <a href="#practice" data-nav="practice">Practice</a>
+    </nav>
+  </div>
+</div>
+
+<main class="wrap page" id="page-overview" data-page="overview">
+  <header>
+    <div class="eyebrow">Total Life Constellation · Astrology + Human Design + I Ching</div>
+    <h1>Courtney VanCulin</h1>
+    <div class="birth">Friday, May 25, 1990 · 3:38 AM EDT (07:38 UT) · Miami, Florida · 25°46′N 80°12′W</div>
+    <div class="big3">
+      <div><b><span class="g">☉</span> Gemini</b><span>Sun 3°51′ · 2nd house</span></div>
+      <div><b><span class="g">☽</span> Gemini</b><span>Moon 15°39′ · 3rd house</span></div>
+      <div><b>↑ Aries</b><span>Rising 9°33′</span></div>
+    </div>
+  </header>
+  <section>
+    <div class="sig">
+      <div class="wheel" id="wheel" role="img" aria-label="Natal chart wheel for Courtney VanCulin, Aries rising"></div>
+      <div class="notes">
+        <div class="note">
+          <div class="eyebrow">The signature</div>
+          <h2>Born the morning after a Gemini New Moon</h2>
+          <p class="lede">The Moon was only twelve degrees ahead of the Sun, a crescent too thin to see, and both were still below the eastern horizon when she was born. Aries was rising over the Atlantic.</p>
+        </div>
+        <p>A new-moon birth puts will and instinct in the same sign, pulling the same way. Courtney's wants and her moods rarely argue; when she decides, her whole system is behind it. The lunation is a seed: she is built to start things, and her life tends to run in fresh beginnings more than in long completions.</p>
+        <p>Both lights are in Gemini, in the 2nd and 3rd houses: talk, writing, siblings and neighbors, the local web of people, and earning from ideas and exchange. Their ruler, Mercury, sits in Taurus in the 1st house, so the mind is the most visible part of her. People meet her thinking.</p>
+      </div>
+    </div>
+  </section>
+  <section><div class="eyebrow">The report</div><div class="cards">
+      <a class="card" href="#chart"><span class="eyebrow">01 · Natal Chart</span><b>The natal chart</b><span class="teaser">Placement by placement, with the wheel’s positions and aspects.</span></a>
+      <a class="card" href="#now"><span class="eyebrow">02 · Right Now</span><b>2026–28 transits</b><span class="teaser">Saturn on her Ascendant, Uranus on her Sun, and the dated calendar.</span></a>
+      <a class="card" href="#elections"><span class="eyebrow">03 · Elections</span><b>Good moments to choose</b><span class="teaser">Nine dated windows for identity, luck and career.</span></a>
+      <a class="card" href="#design"><span class="eyebrow">04 · Human Design</span><b>Manifesting Generator 4/1</b><span class="teaser">Type, authority, cross, channels, and where it meets the astrology.</span></a>
+      <a class="card" href="#chief-feature"><span class="eyebrow">05 · Chief Feature</span><b>Hexagram 23 → 21</b><span class="teaser">The I Ching cast: the life pattern and how she gets through it.</span></a>
+      <a class="card" href="#destiny"><span class="eyebrow">06 · Destiny</span><b>Speak the truth of the moment</b><span class="teaser">Nodes, Midheaven, chart ruler, profile, cross and authority.</span></a>
+      <a class="card" href="#practice"><span class="eyebrow">07 · Practice</span><b>How to live it</b><span class="teaser">Five practices and three life seeds.</span></a>
+  </div></section>
+  <div class="pager"><span></span><a class="next" href="#chart"><span>Next</span>Natal Chart</a></div>
+</main>
+<main class="wrap page" id="page-chart" data-page="chart" hidden>
+  <section>
+    <div class="eyebrow">The natal chart</div>
+    <div class="notes">
+      <div class="note">
+        <h3>Aries rising, Venus in the 1st <span class="pos">AC 9°33′ Ari · ♀ 24°05′ Ari</span></h3>
+        <p>She arrives quickly and directly, and Venus in the rising house adds warmth and attractiveness to that speed. Venus in Aries loves by going first: she makes the move, says the thing, and wants a partner who can keep pace. Venus squares Saturn within one degree, which makes love a place of tests and seriousness. Early on this can feel like rejection or holding back. Over time it becomes the most loyal thing in the chart; her relationships get better with age.</p>
+      </div>
+      <div class="note">
+        <h3>Chart ruler Mars in Pisces, 12th house <span class="pos">♂ 25°36′ Pis · sextile ♄ 0.6°</span></h3>
+        <p>The planet that runs the chart works out of sight. Her drive is private, intuitive and often spent on behalf of something she can't fully name: a person, a cause, a feeling. She needs real retreat to recharge, and her best effort can go unseen. The tight sextile to Saturn gives that hidden fire a spine; discipline makes her will stronger, not weaker. The Part of Fortune sits beside Mars at 27° Pisces, so the luck in this chart comes through solitude, devotion and work done behind the curtain.</p>
+      </div>
+      <div class="note">
+        <h3>Mercury in Taurus, the visible mind <span class="pos">☿ 10°27′ Tau · trine ♅ ♆ · sextile ♃ · square ☊</span></h3>
+        <p>Two Gemini lights, ruled by a slow, sensory Taurus Mercury. She talks like a Gemini and decides like a Taurus: quick to take in, deliberate to conclude, hard to rush once she has made up her mind. Mercury had turned direct only eight days before her birth and was still crossing ground it had already covered, so she rethinks, revises and says things twice to get them right. Trines to Uranus and Neptune in the 10th send original, intuitive ideas straight into her work. The square to the Node means her growth asks her to change the mental habits that feel safest.</p>
+      </div>
+      <div class="note">
+        <h3>A Capricorn stack at the top of the sky <span class="pos">♄ ♅ ♆ in Capricorn · 10th house · ♅ 2.5° from MC</span></h3>
+        <p>Saturn, Uranus and Neptune together are a generational signature for people born in 1989–90. In Courtney's chart they fall in the 10th house, and Uranus sits almost on the Midheaven. Her career is meant to be unconventional. Expect sudden turns in direction, a reputation tied to doing something new, and impatience with any role that only asks her to maintain it. Saturn in its own sign there says authority is earned slowly and then kept. Her Saturn return in 2019–2020 was likely a defining career chapter.</p>
+      </div>
+      <div class="note">
+        <h3>Jupiter in Cancer near the IC, and the cardinal T-square <span class="pos">♃ 11°27′ Can · opp ♅ ♆ · both square AC</span></h3>
+        <p>Jupiter is exalted in Cancer and sits in the 4th house, close to the IC: home, family and roots are a genuine source of good fortune for her. It opposes the Capricorn planets, so home and calling pull against each other. Both ends of that opposition square her Ascendant, making the body and the self the point where the tension lands. She carries the choice between freedom and belonging personally, and it often shows up as restlessness or a sudden new start. When she holds both sides, this is the engine of the chart.</p>
+      </div>
+      <div class="note">
+        <h3>Pluto in the 8th, and the quiet depth under the Gemini surface <span class="pos">♇ 15°54′ Sco · ☽ quincunx ♇ 0.3°</span></h3>
+        <p>Pluto in its own sign and house: shared money, intimacy, inheritance and crisis are the ground where she transforms. Her Moon makes an exact quincunx to Pluto, so her feelings run far deeper than the light, quick Gemini manner suggests. She keeps adjusting between the two, and the people closest to her eventually meet the deeper layer.</p>
+      </div>
+      <div class="note">
+        <h3>North Node in Aquarius, 11th house <span class="pos">☊ 10°49′ Aqu · ☋ in Leo, 5th</span></h3>
+        <p>Her direction is toward friends, groups, networks and shared causes. Being the star of her own story (the Leo South Node in the 5th) comes naturally. Growth comes from putting that creative charisma to work for a circle larger than herself.</p>
+      </div>
+    </div>
+
+    <div class="twocol">
+      <div class="tblwrap">
+        <table>
+          <thead><tr><th>Body</th><th>Position</th><th>House</th></tr></thead>
+          <tbody id="pos"></tbody>
+        </table>
+      </div>
+      <div class="tblwrap">
+        <table>
+          <thead><tr><th>Aspect</th><th></th><th>Orb</th></tr></thead>
+          <tbody id="asp"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  <div class="pager"><a class="prev" href="#overview"><span>Previous</span>Overview</a><a class="next" href="#now"><span>Next</span>Right Now</a></div>
+</main>
+<main class="wrap page" id="page-now" data-page="now" hidden>
+  <section class="now">
+    <div class="note">
+      <div class="eyebrow">Right now · October 29, 2026</div>
+      <h2>A once-in-a-lifetime turn of identity</h2>
+      <p class="lede">Saturn is on her Ascendant while Uranus sits on her Sun, and Pluto and Neptune both aspect that Sun in the same year. Three of these four come once in a lifetime or less.</p>
+    </div>
+    <div class="transits">
+      <div class="tr">
+        <h3>Saturn crosses the Ascendant</h3>
+        <p>The start of a new 29-year cycle of self. She is being asked to take herself seriously, take on weight, and become the person she has been rehearsing. Expect more responsibility, more visibility as an adult authority, and real attention needed on the body. The third and final pass is January 23. After it, Saturn spends two years in her 1st house.</p>
+        <div class="passes"><span class="pass done">May 4, 2026</span><span class="pass done">Oct 28, 2026</span><span class="pass next">Jan 23, 2027</span></div>
+      </div>
+      <div class="tr">
+        <h3>Uranus conjunct the Sun</h3>
+        <p>Uranus reaches the natal Sun once in 84 years. It breaks whatever confines her. Because her Sun is in the 2nd house, money, possessions, values and how she earns are where the changes hit hardest. Sudden openings, abrupt endings, a strong pull to live more on her own terms. The next exact hit is November 22.</p>
+        <div class="passes"><span class="pass done">Jul 4, 2026</span><span class="pass next">Nov 22, 2026</span><span class="pass">Apr 23, 2027</span></div>
+      </div>
+      <div class="tr">
+        <h3>Pluto trine the Sun</h3>
+        <p>Deep change, with support. Pluto in Aquarius trines her Sun from the 11th house, so power and leverage come through networks, collaborators and groups. She can rebuild something fundamental this year without it costing her everything.</p>
+        <div class="passes"><span class="pass done">Feb 5, 2026</span><span class="pass done">Aug 15, 2026</span><span class="pass next">Dec 13, 2026</span></div>
+      </div>
+      <div class="tr">
+        <h3>Neptune sextile the Sun</h3>
+        <p>Neptune has just entered Aries and her 12th house, and it softens the edges of the year with inspiration, intuition and a sense of being guided. It is good for art, spiritual practice and imagination. The last pass comes in March.</p>
+        <div class="passes"><span class="pass done">May 22, 2026</span><span class="pass done">Aug 24, 2026</span><span class="pass next">Mar 18, 2027</span></div>
+      </div>
+      <div class="tr">
+        <h3>Jupiter trine Venus</h3>
+        <p>Exact tomorrow. Jupiter in Leo in her 5th house blesses natal Venus in the 1st: pleasure, romance, creativity and an easier flow of money. It returns twice more, so whatever opens now can grow through next summer.</p>
+        <div class="passes"><span class="pass next">Oct 30, 2026</span><span class="pass">Jan 26, 2027</span><span class="pass">Jun 25, 2027</span></div>
+      </div>
+      <div class="tr">
+        <h3>Next: Saturn meets Venus</h3>
+        <p>Saturn continues through the 1st house onto natal Venus and its square to natal Saturn. This is the classic test or commitment point in relationships: what's real gets formalized, what isn't falls away. It runs from mid-2027 into early 2028.</p>
+        <div class="passes"><span class="pass">Jun 1, 2027</span><span class="pass">Oct 22, 2027</span><span class="pass">Feb 22, 2028</span></div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="eyebrow">Calendar · exact dates, local Eastern time zone within a day</div>
+    <ol class="tl" id="tl"></ol>
+  </section>
+  <div class="pager"><a class="prev" href="#chart"><span>Previous</span>Natal Chart</a><a class="next" href="#elections"><span>Next</span>Elections</a></div>
+</main>
+<main class="wrap page" id="page-elections" data-page="elections" hidden>
+  <section>
+    <div class="note">
+      <div class="eyebrow">Elections · times in Eastern Time</div>
+      <h2>Good moments to choose</h2>
+      <p class="lede">These are moments when the sky lines up with her own chart, for starting things on purpose. Every pick has Mercury and Venus direct, a waxing Moon unless noted, and a Moon making no hard contact with Mars or Saturn.</p>
+      <p>With Emotional authority (see Human Design below), she should treat these dates as offers to respond to, not orders. She can look at them, see which one keeps feeling right over a few days, and use that one.</p>
+    </div>
+
+    <div class="elgroup">
+      <div class="eyebrow" style="padding-bottom:8px"><span class="tag id">Turn of identity</span></div>
+      <div class="el">
+        <div class="when"><b>Jan 14, 2027</b><span>10:18 AM · after 9:20 AM</span></div>
+        <div class="body">
+          <h3>The Moon crosses her Ascendant, right behind Saturn</h3>
+          <p>The waxing Moon meets transiting Saturn on her rising degree at 9:12 AM, then crosses her exact Ascendant at 10:18. Its next contact is a trine to Jupiter. Saturn makes its final pass over her Ascendant nine days later. Of all these dates, this is the clearest moment to claim the new self.</p>
+          <div class="use">For a vow, a new name or look, the first day of a new role, or a public announcement about herself</div>
+        </div>
+      </div>
+      <div class="el">
+        <div class="when"><b>Mar 9, 2027</b><span>9:54 PM</span></div>
+        <div class="body">
+          <h3>A rebirth crescent, like the sky she was born under</h3>
+          <p>About a day and a half after the Pisces New Moon, the young crescent crosses her Ascendant. She was born under the same kind of Moon, one day after a new moon. Neptune is exactly sextile her Sun (0.3°), and the Moon's next aspect is a sextile to Venus at midnight.</p>
+          <div class="use">For private ritual, spiritual vows, a retreat, or starting a creative practice</div>
+          <p class="caveat">Mars, her chart ruler, is retrograde, and Mercury turned direct only on March 3. Keep it inward. It is not a good night for contracts.</p>
+        </div>
+      </div>
+      <div class="el">
+        <div class="when"><b>May 25, 2027</b><span>2:15 AM</span></div>
+        <div class="body">
+          <h3>Solar return, the first full year with Uranus on her Sun</h3>
+          <p>The Sun returns to 3°51′ Gemini about an hour and a half before her birth hour. A small ceremony at this moment, or on waking that morning, opens the year that the Uranus conjunction defines.</p>
+          <div class="use">For intentions for the year, a birthday ritual, or naming what she is leaving behind</div>
+        </div>
+      </div>
+      <div class="el">
+        <div class="when"><b>Jun 4, 2027</b><span>3:42 PM → ~3 AM Jun 5</span></div>
+        <div class="body">
+          <h3>A Gemini New Moon on her natal Moon</h3>
+          <p>This is the strongest identity new moon of the year. The lunation falls at about 14° Gemini, a degree and a half from her natal Moon, and it repeats the Gemini new moon she was born under. In Human Design terms it lands in Gate 35, her Personality Moon gate. The Moon's next aspect is a sextile to Jupiter. Saturn is on her natal Venus that week, which suits commitments. Mercury stays direct until June 10.</p>
+          <div class="use">For starting a new chapter, a move, launching a project under her own name, or a commitment ceremony</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="elgroup">
+      <div class="eyebrow" style="padding-bottom:8px"><span class="tag luck">Good luck</span></div>
+      <div class="el">
+        <div class="when"><b>Nov 21, 2026</b><span>8:00 – 11:00 PM</span></div>
+        <div class="body">
+          <h3>A Venus–Jupiter Moon on the eve of Uranus on her Sun</h3>
+          <p>The waxing gibbous Moon in Aries crosses her natal Venus and closes in on a trine to Jupiter (exact 11:00 PM). Uranus reaches its exact conjunction with her Sun the next day. Mercury and Venus have both just turned direct. This is the first clean window of the season.</p>
+          <div class="use">For a launch, asking for money, a first date, or a celebration</div>
+        </div>
+      </div>
+      <div class="el">
+        <div class="when"><b>Dec 19, 2026</b><span>9:00 – 10:20 AM</span></div>
+        <div class="body">
+          <h3>The Moon on Venus, trining Jupiter, then the Sun</h3>
+          <p>The Moon in Aries on her Venus perfects a trine to Jupiter at 10:20 and then a trine to the Sun. It comes six days after Pluto's final trine to her Sun.</p>
+          <div class="use">For a money move, signing up for something new, or a gift or purchase meant to last</div>
+        </div>
+      </div>
+      <div class="el">
+        <div class="when"><b>Jan 15, 2027</b><span>1:06 – 3:10 PM</span></div>
+        <div class="body">
+          <h3>The best luck window of the winter</h3>
+          <p>The Moon crosses her natal Venus at 1:06 PM and trines Jupiter at 3:10 PM. At the same time, Jupiter itself is trining her natal Venus (exact January 26). Venus and Jupiter are tied together three ways. Finish by 3:10, before the Moon squares the Sun and goes void.</p>
+          <div class="use">For love, art, money, a pitch, or anything she wants to grow</div>
+        </div>
+      </div>
+      <div class="el">
+        <div class="when"><b>Jan 19, 2027</b><span>7:00 – 8:10 PM</span></div>
+        <div class="body">
+          <h3>A Gemini Moon sextile her Venus, applying to Jupiter</h3>
+          <p>The Moon is in her own Sun and Moon sign, sextile natal Venus, with a sextile to Jupiter perfecting at 8:10. Jupiter is 0.7° from trining her Venus, and Saturn's final pass over her Ascendant comes four days later.</p>
+          <div class="use">For writing, sending the message, socializing, or a gathering in a kitchen (see Environment below)</div>
+        </div>
+      </div>
+      <div class="el">
+        <div class="when"><b>Sep 9, 2027</b><span>3:05 – 3:50 PM</span></div>
+        <div class="body">
+          <h3>Career luck: the Moon on her Midheaven and Uranus, trining Jupiter</h3>
+          <p>The waxing Moon in Capricorn sits on her Uranus–Midheaven and closes on a trine to Jupiter at 3:50 PM, four days before Jupiter's exact trine to her Mercury. This falls inside Jupiter's trine to her Midheaven, her best career season of 2027. Start after the Moon's square to Mercury at 3:00.</p>
+          <div class="use">For job offers, contracts, publishing, or putting her name on the work</div>
+        </div>
+      </div>
+    </div>
+    <p class="caveat" style="font-size:15px;color:var(--muted)">The times are for the Eastern time zone. If we know where she will be, each one can be tuned so the election chart has a good rising sign as well.</p>
+  </section>
+  <div class="pager"><a class="prev" href="#now"><span>Previous</span>Right Now</a><a class="next" href="#design"><span>Next</span>Human Design</a></div>
+</main>
+<main class="wrap page" id="page-design" data-page="design" hidden>
+  <section>
+    <div class="note">
+      <div class="eyebrow">Human Design</div>
+      <h2>Manifesting Generator · 4/1 · Emotional authority</h2>
+      <p class="lede">Her Personality Sun is Gate 20, line 4, which is her 3°51′ Gemini Sun. The gates in her Human Design chart match the astrology down to the line: Mercury in 24.4 is 10° Taurus, Venus in 42.4 is 24° Aries, and the Moon in 35.5 is 15° Gemini. Both systems are reading the same sky.</p>
+    </div>
+    <div class="hd">
+      <div class="bodygraph" role="img" aria-label="Simplified bodygraph: Head, Ajna, Throat, G, Heart, Sacral and Solar Plexus defined; Spleen and Root open">
+        <svg viewBox="0 0 300 440" xmlns="http://www.w3.org/2000/svg">
+          <g stroke="var(--rule)" stroke-width="3" fill="none" stroke-linecap="round">
+            <path d="M150 122 L150 150"/><path d="M150 278 L150 318"/><path d="M150 362 L150 385"/>
+            <path d="M128 190 C 90 230, 70 280, 70 310"/><path d="M82 340 L128 340"/><path d="M128 400 C 100 390, 70 380, 60 356"/>
+            <path d="M172 400 C 200 390, 235 380, 245 356"/><path d="M218 340 L172 340"/><path d="M200 274 L172 190"/><path d="M190 286 L170 258"/>
+          </g>
+          <g stroke="var(--accent)" stroke-width="4" fill="none" stroke-linecap="round">
+            <path d="M150 60 L150 80"/>
+            <path d="M158 194 L156 226"/>
+            <path d="M128 184 C 104 232, 104 290, 130 322"/>
+            <path d="M172 184 C 232 212, 256 262, 250 312"/>
+            <path d="M226 326 L210 296"/>
+          </g>
+          <g stroke="var(--ink)" stroke-width="1.2">
+            <polygon points="150,15 125,60 175,60" fill="var(--cool)"/>
+            <polygon points="125,80 175,80 150,122" fill="var(--cool)"/>
+            <rect x="128" y="150" width="44" height="44" fill="var(--cool)"/>
+            <polygon points="150,222 178,250 150,278 122,250" fill="var(--cool)"/>
+            <polygon points="190,296 214,272 218,302" fill="var(--cool)"/>
+            <rect x="128" y="318" width="44" height="44" fill="var(--cool)"/>
+            <polygon points="218,332 262,306 262,358" fill="var(--cool)"/>
+            <polygon points="82,332 38,306 38,358" fill="var(--surface)"/>
+            <rect x="128" y="385" width="44" height="44" fill="var(--surface)"/>
+          </g>
+          <g font-family="var(--f-mono)" font-size="9" fill="var(--muted)" text-anchor="middle">
+            <text x="200" y="40" text-anchor="start">Head</text>
+            <text x="190" y="100" text-anchor="start">Ajna</text>
+            <text x="100" y="166" text-anchor="end">Throat</text>
+            <text x="108" y="253" text-anchor="end">G</text>
+            <text x="230" y="270" text-anchor="start">Heart</text>
+            <text x="150" y="376">Sacral</text>
+            <text x="240" y="374">Solar Plexus</text>
+            <text x="60" y="374">Spleen</text>
+            <text x="150" y="438">Root</text>
+          </g>
+        </svg>
+      </div>
+      <div class="notes">
+        <div class="facts">
+          <div class="fact"><span>Type</span><b>Manifesting Generator</b></div>
+          <div class="fact"><span>Strategy</span><b>Respond, then inform</b></div>
+          <div class="fact"><span>Authority</span><b>Emotional</b></div>
+          <div class="fact"><span>Profile</span><b>4/1 Opportunist / Investigator</b></div>
+          <div class="fact"><span>Definition</span><b>Split</b></div>
+          <div class="fact"><span>Signature / not-self</span><b>Satisfaction / Frustration</b></div>
+          <div class="fact"><span>Digestion</span><b>Alternating appetite</b></div>
+          <div class="fact"><span>Sense</span><b>Inner vision</b></div>
+          <div class="fact"><span>Environment</span><b>Kitchens</b></div>
+        </div>
+        <div class="note">
+          <h3>Incarnation Cross: Juxtaposition Cross of the Now <span class="pos">20/34 | 37/40</span></h3>
+          <p>A 4/1 profile gives a juxtaposition cross, a fixed path she walks rather than chooses. Her four cross gates form two complete channels by themselves: 20–34 (Charisma) and 37–40 (Community). The first is presence turned into power, doing the thing right now, as herself. The second is the bargain between belonging and being alone. Gate 37 is Family, and Gate 40, her Design Earth, is Aloneness. She is built to give a great deal to her people and to need real time away from them, and the cross holds both.</p>
+        </div>
+        <div class="note">
+          <h3>Type and authority</h3>
+          <p>As a Manifesting Generator she has sustainable life-force energy (a defined Sacral) wired straight to the Throat (20–34), which makes her fast, multi-track and quick to skip steps. The method is to wait for something to respond to, check the gut's yes, and tell the people affected before she moves. Frustration means she is pushing without a response. Satisfaction means she is on track. Her authority is Emotional: the Solar Plexus is defined, so clarity comes over time, never in the moment. It is a strange pairing with a cross called the Now. She lives in the present, but she should decide only after riding her feelings up and down.</p>
+        </div>
+        <div class="note">
+          <h3>Five channels, two areas of definition</h3>
+          <p><b>24–61 Awareness</b> (Head to Ajna) makes her a thinker who circles a question until a sudden knowing arrives. Saturn sits in Gate 61 on both the Design and Personality sides. <b>13–33 the Prodigal</b> is the witness who listens, collects stories and tells them back with meaning. <b>35–36 Transitoriness</b> is hunger for new experience, emotionally driven. <b>20–34 Charisma</b> and <b>37–40 Community</b> are the two channels of her cross. Her Head–Ajna area and her large Throat–G–Sacral–Solar Plexus–Heart area don't touch. People who define the Ajna-to-Throat link will feel like they finish her sentences.</p>
+        </div>
+        <div class="note">
+          <h3>Open Spleen, undefined Root</h3>
+          <p>The Spleen is fully open, with no gates. She absorbs other people's fears and their sense of well-being, and she tends to hold on to people, jobs and places that feel good longer than is healthy. Her Root has five active gates (19, 38, 39, 54, 58) but no channel. She feels pressure very strongly and will want to discharge it by rushing. The not-self move is to hurry to get rid of the pressure; the fix is to let it pass through her.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="tblwrap">
+      <table class="gates">
+        <thead><tr><th>Design (red)</th><th>Planet</th><th>Personality</th></tr></thead>
+        <tbody id="gates"></tbody>
+      </table>
+    </div>
+
+    <div class="agree">
+      <div class="eyebrow">Where the two systems agree</div>
+      <div class="note">
+        <h3>The Now is being struck right now</h3>
+        <p>Her most important gift, Gate 20 (Truth Telling with Effervescence), is her Gemini Sun. Transiting Uranus is in Gate 20 this year, and its conjunction with her Sun is Uranus crossing 20.4 itself. The biggest transit of her life so far lands on the center of her Human Design cross.</p>
+      </div>
+      <div class="note">
+        <h3>Home against freedom</h3>
+        <p>In astrology this is Jupiter in Cancer in the 4th house, opposite the Capricorn stack on her Midheaven, both squaring her Ascendant. In Human Design it is 37–40, Family against Aloneness. It is the same tension in two languages, and both put it at the center of who she is.</p>
+      </div>
+      <div class="note">
+        <h3>Opportunity through the network</h3>
+        <p>A 4th-line Personality finds its luck through people she already knows. Her North Node is in Aquarius in the 11th house of friends and groups, and Pluto is trining her Sun from that same 11th house this year. The door opens through her circle.</p>
+      </div>
+      <div class="note">
+        <h3>A seed born to move on</h3>
+        <p>Her Gemini Moon is in Gate 35 (Progress, the hunger for new experience) inside the 35–36 channel of Transitoriness, and she was born the morning after a new moon. Both systems describe someone who starts things and is fed by the next experience.</p>
+      </div>
+      <div class="note">
+        <h3>A slow mind in a fast body</h3>
+        <p>In astrology, Mercury in Taurus rules the Gemini lights. In Human Design, an Emotional Manifesting Generator with a 1st-line Design needs the research done and the feelings settled before she commits. In both, the quick surface is steered by something slower and deliberate.</p>
+      </div>
+    </div>
+  </section>
+  <div class="pager"><a class="prev" href="#elections"><span>Previous</span>Elections</a><a class="next" href="#chief-feature"><span>Next</span>Chief Feature</a></div>
+</main>
+<main class="wrap page" id="page-chief-feature" data-page="chief-feature" hidden>
+  <section class="now">
+    <div class="note">
+      <div class="eyebrow">Chief Feature · the dominant life pattern and obstacle · I Ching</div>
+      <h2>Hexagram 23 changing to 21</h2>
+    </div>
+    <div class="cast" aria-label="Hexagram 23, Splitting Apart, with moving lines 1 and 4, changing to Hexagram 21, Biting Through">
+      <div class="hex">
+        <div class="ln"><i></i></div>
+        <div class="ln"><i></i><i></i></div>
+        <div class="ln mv"><i></i><i></i></div>
+        <div class="ln"><i></i><i></i></div>
+        <div class="ln"><i></i><i></i></div>
+        <div class="ln mv"><i></i><i></i></div>
+      </div>
+      <div class="hexcap"><b>23 · Splitting Apart</b><span>Mountain over Earth · moving lines 1 and 4</span></div>
+      <div class="arrow">→</div>
+      <div class="hex">
+        <div class="ln"><i></i></div>
+        <div class="ln"><i></i><i></i></div>
+        <div class="ln"><i></i></div>
+        <div class="ln"><i></i><i></i></div>
+        <div class="ln"><i></i><i></i></div>
+        <div class="ln"><i></i></div>
+      </div>
+      <div class="hexcap"><b>21 · Biting Through</b><span>Fire over Thunder</span></div>
+    </div>
+    <p class="lede">Hexagram 23 is a mountain worn down to the earth it rests on: a structure coming apart from below. The two moving lines name where: <i>“The leg of the bed is split. Those who persevere are destroyed”</i> (line 1, the foundation), and <i>“The bed is split up to the skin”</i> (line 4, the body itself). The answer is Hexagram 21: something is caught between the teeth, and the way through is to bite down.</p>
+
+    <div class="cf">
+      <div class="tr">
+        <h3>Life story</h3>
+        <ul class="pts">
+          <li><b>Core struggle:</b> she keeps holding up a structure that has already started to fall (a role, a home, a relationship, a version of herself) out of loyalty, and because it once felt good.</li>
+          <li><b>How it shows up:</b> too many threads at once (Gemini, Manifesting Generator) until the complexity itself becomes the obstacle; frustration; a sense that her life is splitting into pieces that don't talk to each other.</li>
+          <li><b>Underlying fear:</b> that if she lets the old thing fall, there will be nothing underneath her.</li>
+        </ul>
+      </div>
+      <div class="tr">
+        <h3>Transformation path</h3>
+        <ul class="pts">
+          <li><b>From 23:</b> let the worn-out thing fall. The Judgment says that <i>“it does not further one to go anywhere”</i>: rest on the broad base, don't prop up the peak. Holding on is the misfortune. Letting go is not.</li>
+          <li><b>From 21:</b> name the obstacle and bite through it cleanly. Fire over Thunder is clarity joined to decisive movement. One clear cut does more than a hundred adjustments.</li>
+          <li><b>Integration:</b> she becomes someone who can see exactly what has to end and end it with grace, and who helps others do the same.</li>
+        </ul>
+      </div>
+      <div class="tr">
+        <h3>Where it fits her Human Design</h3>
+        <ul class="pts">
+          <li><b>Hexagram 23 is literally her split.</b> Her definition is split between Head–Ajna and Throat, and Gate 23 (Assimilation) is one of the gates that bridges exactly that gap, through the channel 43–23. The cast named the gate that would join her two halves.</li>
+          <li><b>Her open Spleen</b> is the mechanism of line 1: it holds on to what feels good long after it is healthy.</li>
+          <li><b>Biting with Emotional authority:</b> she bites after the wave has settled, never in the middle of frustration. A Gate 21 clarity comes after the feeling has passed.</li>
+        </ul>
+      </div>
+      <div class="tr">
+        <h3>Where it fits her astrology</h3>
+        <ul class="pts">
+          <li><b>Saturn on the Ascendant</b> is line 4, “split up to the skin.” The old self-image wears through, and a sturdier one is built in its place.</li>
+          <li><b>Uranus on the Sun</b> is the splitting itself: sudden breaks in money and values (2nd house) that clear the ground.</li>
+          <li><b>Line 1, the leg of the bed,</b> is her 4th-house Jupiter in Cancer: home and roots are where a foundation may need to change.</li>
+          <li><b>Biting through</b> is her Aries rising and Mars sextile Saturn: decisive action backed by discipline.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <div class="pager"><a class="prev" href="#design"><span>Previous</span>Human Design</a><a class="next" href="#destiny"><span>Next</span>Destiny</a></div>
+</main>
+<main class="wrap page" id="page-destiny" data-page="destiny" hidden>
+  <section>
+    <div class="note">
+      <div class="eyebrow">Destiny · nodes, MC, chart ruler (astrology) + profile, cross, authority (Human Design)</div>
+      <h2>To speak the truth of the moment, for her circle</h2>
+      <p class="lede">Courtney's destiny is to take the quick, bright Gemini mind she was born with and turn it into truth spoken in the moment, for a community larger than herself.</p>
+      <p>Her Aries rising and Gemini lights make her a fast, original starter. Her North Node in Aquarius in the 11th asks her to put that brightness to work for friends, groups and causes, rather than only for her own stage (the South Node in Leo in the 5th). The Capricorn stack on her Midheaven, with Uranus right on it, says her public work is meant to be unconventional and earned over time.</p>
+      <p>In Human Design her 4/1 profile and the Juxtaposition Cross of the Now describe a fixed path. She is here to be fully present (Gate 20), turn that presence into power (Gate 34), and hold the bargain between family and aloneness (37/40). The opportunities come through her network, and she should commit only after her research is done and her feelings have settled.</p>
+    </div>
+    <div class="cf">
+      <div class="tr">
+        <h3>Astrology destiny markers</h3>
+        <ul class="pts">
+          <li><b>North Node 10°49′ Aquarius, 11th house:</b> growth through community, friendship, shared causes and the future. Away from the comfort of the South Node in Leo in the 5th: performance, romance, being the star.</li>
+          <li><b>Midheaven 6°22′ Capricorn, with Uranus 2.5° away:</b> a public identity built on authority earned slowly, delivered in a form no one has seen before. She is meant to innovate inside serious structures.</li>
+          <li><b>Chart ruler Mars in Pisces, 12th house:</b> she runs on private devotion. Her destiny moves forward through work done out of sight, retreat, and service to something she can't fully name.</li>
+          <li><b>Big Saturn lesson, Venus square Saturn (1°):</b> love and worth are tested before they're kept. The commitments that survive Saturn's pass over her Venus in 2027–28 are the ones meant to last.</li>
+        </ul>
+      </div>
+      <div class="tr">
+        <h3>Human Design destiny markers</h3>
+        <ul class="pts">
+          <li><b>Profile 4/1, the Opportunist and the Investigator:</b> she needs a solid foundation of knowledge (1), and her life opens through the people she already knows (4). Her opportunities come from friendship, not from cold doors.</li>
+          <li><b>Juxtaposition Cross of the Now (20/34 | 37/40):</b> a fixed fate built from two complete channels. Her presence becomes power, and her care for her people is balanced by real time alone.</li>
+          <li><b>Emotional authority:</b> destiny shows up through how she decides. She lives in the now but must decide over time.</li>
+          <li><b>Key gates: 20 (the Now), 35 (Progress), and the cast's 23/21:</b> speak the truth of the moment, chase the next experience, let the worn-out structure fall and bite through what's left.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cf">
+      <p><b>Through an astrology lens:</b> her destiny moves from a bright personal stage toward the circle (North Node in Aquarius), through a career that breaks the mold (Uranus on the Midheaven). The years 2026–27, with Saturn on her Ascendant and Uranus on her Sun, are the turn where that becomes real.</p>
+      <p><b>Through a Human Design lens:</b> she is not meant to be steady and single-track. She is meant to be fully present, respond to what life brings, wait out her emotional wave, and then act with her whole body. The destiny is a life of many things, done with satisfaction.</p>
+    </div>
+  </section>
+  <div class="pager"><a class="prev" href="#chief-feature"><span>Previous</span>Chief Feature</a><a class="next" href="#practice"><span>Next</span>Practice</a></div>
+</main>
+<main class="wrap page" id="page-practice" data-page="practice" hidden>
+  <section>
+    <div class="note">
+      <div class="eyebrow">Practical integration</div>
+      <h2>How to live it</h2>
+    </div>
+    <div class="practice">
+      <div class="pr"><div class="n">1</div><div>
+        <h3>Gate 20 · Speak in the now</h3>
+        <ul class="pts">
+          <li>When something gets a clear gut response, say it out loud then and there, without rehearsing. Her truth is most alive in the moment.</li>
+          <li>Notice the difference between speaking from presence and speaking to fill a silence.</li>
+        </ul>
+      </div></div>
+      <div class="pr"><div class="n">2</div><div>
+        <h3>Emotional authority · Ride the wave</h3>
+        <ul class="pts">
+          <li>Sleep on every real decision. For big ones, give it a week and check how it feels at a high point and at a low point.</li>
+          <li>For one month, write down her mood once a day to learn the shape of her wave.</li>
+          <li>A “yes” that is still a yes after the wave is her answer.</li>
+        </ul>
+      </div></div>
+      <div class="pr"><div class="n">3</div><div>
+        <h3>Hexagrams 23 → 21 · Let it fall, then bite through</h3>
+        <ul class="pts">
+          <li>Make a list of everything she is holding up out of loyalty or habit: roles, commitments, things, versions of herself.</li>
+          <li>Ask of each one: “Is this still standing, or am I holding it up?”</li>
+          <li>Make one clean cut per season, chosen after the wave settles, not in frustration.</li>
+        </ul>
+      </div></div>
+      <div class="pr"><div class="n">4</div><div>
+        <h3>Saturn practice · A spine for the new self</h3>
+        <ul class="pts">
+          <li>While Saturn crosses her Ascendant and moves through the 1st house (2026–2029), keep one daily discipline for the body: movement, sleep, food.</li>
+          <li>Let responsibility look good on her. She is becoming someone people take seriously.</li>
+        </ul>
+      </div></div>
+      <div class="pr"><div class="n">5</div><div>
+        <h3>37/40 and Jupiter in Cancer · Home and aloneness</h3>
+        <ul class="pts">
+          <li>Protect real time alone every week; Gate 40 needs it to keep giving.</li>
+          <li>Gather people around food. Her best environment is the kitchen, the creative hub where people commune.</li>
+          <li>Notice when giving to her people turns into resentment. That's the signal she needs a break.</li>
+        </ul>
+      </div></div>
+    </div>
+    <div class="note">
+      <h3>Life seeds · three anchors</h3>
+    </div>
+    <div class="seeds">
+      <div class="seed"><span>Path</span><b>Grow the circle</b><p>North Node in Aquarius in the 11th, with a 4th-line profile: put her energy into friendships, groups and a shared cause.</p></div>
+      <div class="seed"><span>Lesson</span><b>Let it fall with grace</b><p>Hexagram 23 and an open Spleen: stop propping up what is already falling, and make the cut cleanly.</p></div>
+      <div class="seed"><span>Gift</span><b>The truth of the moment</b><p>Gate 20 on her Gemini Sun: say what is true, right now, with effervescence. This year Uranus is lighting that gate.</p></div>
+    </div>
+  </section>
+  <div class="pager"><a class="prev" href="#destiny"><span>Previous</span>Destiny</a><span></span></div>
+</main>
+<div class="wrap foot">
+  <footer>
+    <p>Computed with the Celestial Tracker (CT-12) engine: tropical zodiac, Placidus houses, mean lunar node. Positions agree with the tracker app to about 1′. Birth time 3:38 AM Eastern Daylight Time (UTC−4) for Miami; the Ascendant moves about 1° every 4 minutes, so house placements depend on that time.</p>
+    <p>Human Design data from her MyHumanDesign chart (Design and Personality gates, type, authority, profile, cross). The bodygraph here is simplified to centers and defined channels. Elections were searched with the CT-12 election finder at hourly steps, and the exact lunar times were refined to about 6 minutes. The Chief Feature was cast on October 29, 2026 with the three-coin method: one throw for the question “What is Courtney's Chief Feature, the dominant life pattern and obstacle she is here to work through?”</p>
+    <p>Report prepared October 29, 2026.</p>
+  </footer>
+</div>
+<script>
+const BODIES = [
+  ["Sun", "☉", 63.85, false, 2],
+  ["Moon", "☽", 75.65, false, 3],
+  ["Mercury", "☿", 40.45, false, 1],
+  ["Venus", "♀", 24.083, false, 1],
+  ["Mars", "♂", 355.6, false, 12],
+  ["Jupiter", "♃", 101.45, false, 4],
+  ["Saturn", "♄", 295.017, true, 10],
+  ["Uranus", "♅", 278.917, true, 10],
+  ["Neptune", "♆", 284.183, true, 10],
+  ["Pluto", "♇", 225.9, true, 8],
+  ["North Node", "☊", 310.817, false, 11],
+];
+const CUSPS = [9.55, 44.8, 72.217, 96.367, 121.367, 151.317, 189.55, 224.8, 252.217, 276.367, 301.367, 331.317];
+const SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"];
+const SIGN_G = ["♈","♉","♊","♋","♌","♍","♎","♏","♐","♑","♒","♓"];
+const ASPECTS = [["conjunct",0,8,"☌",""],["opposite",180,8,"☍","hard"],["trine",120,7,"△","easy"],["square",90,7,"□","hard"],["sextile",60,5,"⚹","easy"],["quincunx",150,2,"⚻","minor"]];
+
+const fmt = (lon) => { const s = Math.floor(lon / 30), d = lon - s * 30; const deg = Math.floor(d), min = Math.round((d - deg) * 60); return [deg, min, s]; };
+const posStr = (lon) => { const [d, m, s] = fmt(lon); return `${d}°${String(m).padStart(2, "0")}′ ${SIGNS[s]}`; };
+const sep = (a, b) => { const x = Math.abs(a - b) % 360; return x > 180 ? 360 - x : x; };
+
+// positions table
+const pos = document.getElementById("pos");
+const rows = BODIES.map(([n, g, lon, rx, h]) => `<tr><td><span class="g">${g}</span> ${n}</td><td class="m">${posStr(lon)}${rx ? " ℞" : ""}</td><td class="m">${h}</td></tr>`);
+rows.push(`<tr><td>Ascendant</td><td class="m">${posStr(CUSPS[0])}</td><td class="m">1</td></tr>`);
+rows.push(`<tr><td>Midheaven</td><td class="m">${posStr(CUSPS[9])}</td><td class="m">10</td></tr>`);
+rows.push(`<tr><td>Part of Fortune</td><td class="m">${posStr(357.75)}</td><td class="m">12</td></tr>`);
+pos.innerHTML = rows.join("");
+
+// aspects among bodies + angles
+const POINTS = BODIES.filter(b => b[0] !== "North Node").map(b => [b[0], b[1], b[2]])
+  .concat([["North Node", "☊", 310.817], ["Ascendant", "AC", CUSPS[0]], ["Midheaven", "MC", CUSPS[9]]]);
+const found = [];
+for (let i = 0; i < POINTS.length; i++) for (let j = i + 1; j < POINTS.length; j++) {
+  const [an, ag, al] = POINTS[i], [bn, bg, bl] = POINTS[j];
+  if ((an === "Ascendant" || an === "Midheaven") && (bn === "Ascendant" || bn === "Midheaven")) continue;
+  const s = sep(al, bl);
+  for (const [name, ang, orb, sym, kind] of ASPECTS) {
+    const o = Math.abs(s - ang);
+    if (o <= orb) found.push({ an, ag, bn, bg, name, sym, kind, o, ai: i, bi: j });
+  }
+}
+found.sort((a, b) => a.o - b.o);
+const glyph = (g) => g.length > 1 ? g : `<span class="g">${g}</span>`;
+document.getElementById("asp").innerHTML = found.map(f =>
+  `<tr><td>${glyph(f.ag)} ${f.an}</td><td class="asp-${f.kind || "none"}"><span class="g">${f.sym}</span> ${f.name} ${glyph(f.bg)} ${f.bn}</td><td class="m">${f.o.toFixed(1)}°</td></tr>`).join("");
+
+// wheel
+(function wheel() {
+  const S = 520, C = S / 2, R0 = 250, R1 = 212, R2 = 170, RG = 146, RI = 96;
+  const AC = CUSPS[0];
+  const ang = (lon) => (180 + (lon - AC)) * Math.PI / 180;
+  const xy = (lon, r) => [C + r * Math.cos(ang(lon)), C - r * Math.sin(ang(lon))];
+  const el = [];
+  el.push(`<circle cx="${C}" cy="${C}" r="${R0}" fill="var(--surface)" stroke="var(--rule)"/>`);
+  el.push(`<circle cx="${C}" cy="${C}" r="${R1}" fill="none" stroke="var(--rule)"/>`);
+  el.push(`<circle cx="${C}" cy="${C}" r="${R2}" fill="none" stroke="var(--rule)"/>`);
+  el.push(`<circle cx="${C}" cy="${C}" r="${RI}" fill="var(--bg)" stroke="var(--rule)"/>`);
+  // signs
+  for (let s = 0; s < 12; s++) {
+    const [x1, y1] = xy(s * 30, R1), [x2, y2] = xy(s * 30, R0);
+    el.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--rule)"/>`);
+    const [tx, ty] = xy(s * 30 + 15, (R0 + R1) / 2);
+    el.push(`<text x="${tx}" y="${ty}" font-size="20" fill="var(--muted)" text-anchor="middle" dominant-baseline="central" font-family="var(--f-glyph)">${SIGN_G[s]}&#xFE0E;</text>`);
+    for (let d = 5; d < 30; d += 5) {
+      const [a1, b1] = xy(s * 30 + d, R1), [a2, b2] = xy(s * 30 + d, R1 + (d % 10 ? 4 : 7));
+      el.push(`<line x1="${a1}" y1="${b1}" x2="${a2}" y2="${b2}" stroke="var(--rule)"/>`);
+    }
+  }
+  // houses
+  CUSPS.forEach((c, i) => {
+    const angle = i === 0 || i === 3 || i === 6 || i === 9;
+    const [x1, y1] = xy(c, RI), [x2, y2] = xy(c, angle ? R0 + 6 : R2);
+    el.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${angle ? "var(--ink)" : "var(--rule)"}" stroke-width="${angle ? 1.4 : 1}"/>`);
+    const next = CUSPS[(i + 1) % 12]; let mid = c + (((next - c) + 360) % 360) / 2;
+    const [hx, hy] = xy(mid, RI + 13);
+    el.push(`<text x="${hx}" y="${hy}" font-size="10" fill="var(--muted)" text-anchor="middle" dominant-baseline="central" font-family="var(--f-mono)">${i + 1}</text>`);
+  });
+  [["AC", CUSPS[0]], ["MC", CUSPS[9]]].forEach(([l, c]) => {
+    const [x, y] = xy(c, R0 + 2);
+    const dx = l === "AC" ? -6 : 0, dy = l === "MC" ? -6 : 0;
+    el.push(`<text x="${x + dx}" y="${y + dy}" font-size="11" fill="var(--accent)" text-anchor="${l === "AC" ? "end" : "middle"}" dominant-baseline="${l === "MC" ? "auto" : "central"}" font-family="var(--f-mono)">${l}</text>`);
+  });
+  // aspect lines (major only, bodies only)
+  found.filter(f => f.kind && f.kind !== "minor" && f.an !== "Ascendant" && f.bn !== "Ascendant" && f.an !== "Midheaven" && f.bn !== "Midheaven").forEach(f => {
+    const [x1, y1] = xy(POINTS[f.ai][2], RI - 2), [x2, y2] = xy(POINTS[f.bi][2], RI - 2);
+    el.push(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--${f.kind})" stroke-width="1" opacity=".7"/>`);
+  });
+  // planets, spread to avoid overlap
+  const ps = BODIES.map(b => ({ g: b[1], lon: b[2], rx: b[3], d: b[2] })).sort((a, b) => a.lon - b.lon);
+  for (let k = 0; k < 4; k++) for (let i = 0; i < ps.length; i++) {
+    const a = ps[i], b = ps[(i + 1) % ps.length];
+    const gap = ((b.d - a.d) + 360) % 360;
+    if (gap < 8) { const push = (8 - gap) / 2; a.d -= push; b.d += push; }
+  }
+  ps.forEach(p => {
+    const [mx, my] = xy(p.lon, R2), [mx2, my2] = xy(p.lon, R2 - 6);
+    el.push(`<line x1="${mx}" y1="${my}" x2="${mx2}" y2="${my2}" stroke="var(--ink)" stroke-width="1.5"/>`);
+    const [gx, gy] = xy(p.d, RG);
+    const col = p.g === "☉" ? "var(--accent)" : p.g === "☽" ? "var(--accent)" : "var(--ink)";
+    el.push(`<text x="${gx}" y="${gy}" font-size="19" fill="${col}" text-anchor="middle" dominant-baseline="central" font-family="var(--f-glyph)">${p.g}&#xFE0E;</text>`);
+    const [dx, dy] = xy(p.d, RG - 20);
+    const [deg] = fmt(p.lon);
+    el.push(`<text x="${dx}" y="${dy}" font-size="9" fill="var(--muted)" text-anchor="middle" dominant-baseline="central" font-family="var(--f-mono)">${deg}°${p.rx ? "℞" : ""}</text>`);
+  });
+  document.getElementById("wheel").innerHTML = `<svg viewBox="0 0 ${S} ${S}" xmlns="http://www.w3.org/2000/svg">${el.join("")}</svg>`;
+})();
+
+// timeline
+const TODAY = "2026-10-29";
+const EVENTS = [
+  ["2026-02-05", "<b>Pluto trine Sun</b>, first pass"],
+  ["2026-05-04", "<b>Saturn conjunct Ascendant</b>, first pass"],
+  ["2026-05-22", "<b>Neptune sextile Sun</b>, first pass"],
+  ["2026-07-04", "<b>Uranus conjunct Sun</b>, first pass"],
+  ["2026-08-15", "<b>Pluto trine Sun</b>, second pass"],
+  ["2026-08-24", "<b>Neptune sextile Sun</b>, second pass"],
+  ["2026-10-28", "<b>Saturn conjunct Ascendant</b>, second pass"],
+  ["2026-10-30", "<b>Jupiter trine Venus</b>: love, art, money ease"],
+  ["2026-11-22", "<b>Uranus conjunct Sun</b>, second pass"],
+  ["2026-12-08", "North Node sextile Venus"],
+  ["2026-12-11", "Saturn stations direct at 7°56′ Aries, just behind her Ascendant"],
+  ["2026-12-13", "<b>Pluto trine Sun</b>, final pass; Jupiter stations retrograde"],
+  ["2027-01-23", "<b>Saturn conjunct Ascendant</b>, final pass. Saturn enters the 1st house"],
+  ["2027-01-26", "Jupiter trine Venus, second pass"],
+  ["2027-03-18", "<b>Neptune sextile Sun</b>, final pass"],
+  ["2027-03-22", "Saturn sextile Moon: emotional steadiness, good for commitments"],
+  ["2027-04-23", "<b>Uranus conjunct Sun</b>, final pass"],
+  ["2027-06-01", "<b>Saturn conjunct Venus</b>, first pass: relationships tested or formalized"],
+  ["2027-06-07", "Neptune square Midheaven: career goals blur and get reimagined"],
+  ["2027-06-25", "Jupiter trine Venus, final pass"],
+  ["2027-08-12", "Neptune square Midheaven, second pass"],
+  ["2027-08-13", "Jupiter square Sun"],
+  ["2027-08-15", "Uranus sextile Ascendant"],
+  ["2027-08-25", "Jupiter trine Midheaven: a strong career window"],
+  ["2027-09-13", "Jupiter trine Mercury: writing, contracts, good news"],
+  ["2027-10-07", "Jupiter square Moon"],
+  ["2027-10-22", "<b>Saturn conjunct Venus</b>, second pass"],
+  ["2027-12-08", "Jupiter opposite Mars"],
+  ["2027-12-25", "North Node trine Sun"],
+  ["2028-02-22", "<b>Saturn conjunct Venus</b>, final pass"],
+  ["2028-07-22", "Saturn conjunct Mercury begins (through April 2029); Uranus nears her Moon"],
+];
+const fmtDate = (s) => new Date(s + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+let yr = "", html = "";
+EVENTS.forEach(([d, t]) => {
+  const y = d.slice(0, 4);
+  if (y !== yr) { yr = y; html += `<li class="yr" style="display:block">${y}</li>`; }
+  const cls = d < TODAY ? "past" : (d <= "2026-10-30" ? "today" : "");
+  html += `<li class="${cls}"><time datetime="${d}">${fmtDate(d)}</time><span>${t}</span></li>`;
+});
+document.getElementById("tl").innerHTML = html;
+
+// human design gates (from her MyHumanDesign chart)
+const HD = [["☉","Sun","37.1","20.4"],["⊕","Earth","40.1","34.4"],["☊","North Node","13.4","19.2"],["☋","South Node","7.4","33.2"],["☽","Moon","30.4","35.5"],["☿","Mercury","13.6","24.4"],["♀","Venus","61.6","42.4"],["♂","Mars","54.5","36.4"],["♃","Jupiter","15.3","39.3"],["♄","Saturn","61.2","61.5"],["♅","Uranus","58.6","58.6"],["♆","Neptune","38.5","38.6"],["♇","Pluto","1.5","1.3"]];
+document.getElementById("gates").innerHTML = HD.map(([g, n, d, p]) =>
+  `<tr><td class="m des">${d}</td><td><span class="g">${g}</span> ${n}</td><td class="m per">${p}</td></tr>`).join("");
+
+// pages: one view per hash
+const PAGE_IDS = ["overview","chart","now","elections","design","chief-feature","destiny","practice"];
+function showPage() {
+  const id = PAGE_IDS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "overview";
+  document.querySelectorAll(".page").forEach(p => { p.hidden = p.dataset.page !== id; });
+  document.querySelectorAll("[data-nav]").forEach(a => {
+    const on = a.dataset.nav === id;
+    a.classList.toggle("on", on);
+    if (on) { a.setAttribute("aria-current", "page"); a.scrollIntoView({ block: "nearest", inline: "center" }); } else a.removeAttribute("aria-current");
+  });
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", showPage);
+showPage();
+</script>
+</body>
+</html>
